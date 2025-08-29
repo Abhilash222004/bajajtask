@@ -11,9 +11,9 @@ export default function handler(req, res) {
 
     return res.status(200).json({
       is_success: true,
-      user_id: "abhir_bansal_19022004",
-      email: "abhir.bansal2022@vitstudent.ac.in",
-      roll_number: "22BCE0418",
+      user_id: "abhilash_maity_22072004",
+      email: "abhilash.maity2022@vitstudent.ac.in",
+      roll_number: "22BEC0893",
       odd_numbers,
       even_numbers,
       alphabets,
